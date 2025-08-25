@@ -6,11 +6,11 @@ files:
 
 hooks:
   DownloadBundle:
-    - location: scripts/install_apache.sh
+    - location: install_apache.sh
       timeout: 300
       runas: root
   
   BeforeInstall:
-    - location: scripts/cleanup_files.sh
+    - location: cleanup_files.sh
       timeout: 300
       runas: root
