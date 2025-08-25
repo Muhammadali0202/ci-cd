@@ -1,16 +1,17 @@
 version: 0.0
 os: linux
+
 files:
   - source: /
     destination: /var/www/html
 
 hooks:
-  DownloadBundle:
-    - location: install_apache.sh
-      timeout: 300
-      runas: root
-  
   BeforeInstall:
     - location: cleanup_files.sh
+      timeout: 300
+      runas: root
+
+  AfterInstall:
+    - location: install_apache.sh
       timeout: 300
       runas: root
