@@ -10,8 +10,6 @@ hooks:
     - location: install_apache.sh
       timeout: 300
       runas: root
-
-  AfterInstall:
     - location: cleanup_files.sh
       timeout: 300
       runas: root
